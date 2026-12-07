@@ -24,7 +24,7 @@ dev = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "pytest-ruff==0.5",
-    "pytest-ty==0.3.0",
+    "pytest-ty==0.4.0",
     "ruff==0.17.6",
     "ty==1.2.0",
 ]

@@ -112,7 +112,7 @@ dev = [
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "pytest-ruff", specifier = "==0.5" },
-    { name = "pytest-ty", specifier = "==0.3.0" },
+    { name = "pytest-ty", specifier = "==0.4.0" },
     { name = "ruff", specifier = "==0.17.6" },
     { name = "ty", specifier = "==1.2.0" },
 ]
@@ -189,15 +189,15 @@ wheels = [
 
 [[package]]
 name = "pytest-ty"
-version = "0.3.0"
+version = "0.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pytest" },
     { name = "ty" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cb/ab/ac1a25aadf2c01e847c4fb1b24767808f840ae123b9519db14b5f9966e63/pytest_ty-0.3.0.tar.gz", hash = "sha256:a65c91c4b6a69f9e7b630e9f639fe794c29321616770953ee29065d387b20f82", size = 4159, upload-time = "2026-09-05T15:39:05.593Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d3/c3/f1c7b97a9e73b8a5b9d493e597c5c281124471967a34a7519a36e6e0c332/pytest_ty-0.4.0.tar.gz", hash = "sha256:c4245fcbcfeb5de4404d803baf9d780b165970fd97a5f32ed092583e23ffb132", size = 4540, upload-time = "2026-12-07T09:35:32.314Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ed/0b/208493a7c466338c48132ece0c576cba7423ce4fbcf1e09a020b454e70b6/pytest_ty-0.3.0-py3-none-any.whl", hash = "sha256:83d4e7953360010b15c57c5978325d3a470613b1b75e826f6303e1d6054f2304", size = 5138, upload-time = "2026-09-05T15:39:04.661Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/9f/b8778fb79e98a08acff257199006c1b566c52b4f066792aca76514ffe2e5/pytest_ty-0.4.0-py3-none-any.whl", hash = "sha256:4e21b87e52fbb4dfcc7e210d04b5d5ffcfb40f957066a9317678f96d91002343", size = 5135, upload-time = "2026-12-07T09:35:31.585Z" },
 ]
 
 [[package]]
